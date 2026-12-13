@@ -1,5 +1,7 @@
 # MelGen
 
+> **Status, December 2026: parked and archived.** MelGen tried writing melodies over a typed leadsheet with Apple's on-device Foundation Models, as an AUv3 for iPad and Mac, and was played on a device in August 2026. Its roadmap stops at a gate it set itself: a trained model would have to beat the transparent statistical chain on the same seeds before shipping, and that step was not started. The Swift line (`enkerli-swift` and the plugins built on it) was written on 5 and 6 September 2026 and parked on 13 December 2026, while the suite's plugin work went on in its JUCE and DPF builds. The repository itself doesn't record why work stopped after September.
+
 **MelGen** is an iOS/macOS AUv3 MIDI plug-in that composes melodic lines over a
 chord progression using Apple's on-device Foundation Models, then loops them as
 MIDI for whatever instrument you point it at. Type a leadsheet progression, hit
